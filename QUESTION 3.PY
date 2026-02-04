@@ -1,0 +1,11 @@
+print("Kathiravan-24BAD057")
+import numpy as np
+print("Q3 Monte Carlo Risk Estimation")
+np.random.seed(10)
+returns = np.random.normal(0.001, 0.02, 10000)
+expected_return = np.mean(returns)
+probability_loss = np.sum(returns < 0) / len(returns)
+confidence_interval = np.percentile(returns, [2.5, 97.5])
+print("Expected Return:", expected_return)
+print("Probability of Loss:", probability_loss)
+print("95% Confidence Interval:", confidence_interval)
